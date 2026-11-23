@@ -373,7 +373,8 @@ This repository focuses on research whose **primary goal** is to **recover or en
 ([26](#arxiv2026), [25](#arxiv2025), [24](#arxiv2024), [23](#arxiv2023), [22](#arxiv2022))
 
 #### arxiv2026
-
+- [Binary Summarization] [BinXSight: Fast Binary Program Summarization via Hierarchical Modular Decomposition](http://arxiv.org/abs/2611.27816).
+- [Decompilation] [Faultless: A Program Equivalence Technique for Validating and Evaluating Neural Decompilers](http://arxiv.org/abs/2609.34089). [[repo](https://github.com/squaresLab/faultless)].
 - [Type inference] [InterType: Breaking the Single-Function Barrier in Neural Binary Type Inference](https://arxiv.org/abs/2610.26906).
 - [Decompilation] [Binary Decompilation LLM with Feedback-Driven Multi-Turn Refinement](http://arxiv.org/abs/2606.16162). [[hugging face](https://huggingface.co/AutoDecompiler)]
 - [Code Refinement] [PCodeTrans: Translate Decompiled Pseudocode to Compilable and Executable Equivalent](https://arxiv.org/abs/2603.14855).
