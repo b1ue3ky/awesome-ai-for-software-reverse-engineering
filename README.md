@@ -474,6 +474,7 @@ This repository focuses on research whose **primary goal** is to **recover or en
 | [evyatar9/GptHidra](https://github.com/evyatar9/GptHidra) | ![Last Commit](https://img.shields.io/github/last-commit/evyatar9/GptHidra) | [![Stars](https://img.shields.io/github/stars/evyatar9/GptHidra?style=social)](https://github.com/evyatar9/GptHidra) |
 | [moyix/gpt-wpre](https://github.com/moyix/gpt-wpre) | ![Last Commit](https://img.shields.io/github/last-commit/moyix/gpt-wpre) | [![Stars](https://img.shields.io/github/stars/moyix/gpt-wpre?style=social)](https://github.com/moyix/gpt-wpre) |
 | [symgraph/GhidrAssist](https://github.com/symgraph/GhidrAssist) | ![Last Commit](https://img.shields.io/github/last-commit/symgraph/GhidrAssist) | [![Stars](https://img.shields.io/github/stars/symgraph/GhidrAssist)](https://github.com/symgraph/GhidrAssist) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 ## 🔗 Contributing
 
